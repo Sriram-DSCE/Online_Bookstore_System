@@ -1,4 +1,4 @@
-Online Bookstore Management System
+ONLINE BOOKSTORE MANAGEMENT SYSTEM:
 
 This project is an Online Bookstore Management System developed as part of an internship at Codec Technologies. The application allows users to browse books, add them to a cart, and place orders, while administrators can manage book inventory through full CRUD operations.
 
@@ -6,7 +6,7 @@ The system supports user authentication with role-based access, where admin user
 
 The backend is built using Spring Boot and Spring Data JPA, with MySQL used for data persistence. The frontend is implemented using Thymeleaf templates and custom CSS to provide a clean and user-friendly interface.
 
-Key Features
+KEY FEATURES:
 
 User registration and login
 
@@ -22,7 +22,7 @@ Order placement with dummy payment flow
 
 MySQL database integration
 
-Technologies Used
+TECHNOLOGIES USED:
 
 Java (Spring Boot)
 
@@ -34,7 +34,7 @@ Thymeleaf
 
 HTML, CSS
 
-Internship Information
+INTYERNSHIP INFORMATION:
 
 Organization: Codec Technologies
 
